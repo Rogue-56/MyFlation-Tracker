@@ -1,0 +1,12 @@
+# Ignore huge folders
+node_modules/
+**/node_modules/
+
+# Ignore secrets/passwords (NEVER UPLOAD THESE)
+.env
+**/.env
+
+# Ignore system files
+.DS_Store
+dist/
+build/
